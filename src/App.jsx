@@ -1,6 +1,7 @@
 import React from "react";
 import "./App.css";
 
+
 function App() {
   return (
     <div className="card">
@@ -8,7 +9,7 @@ function App() {
         <div className="container">
           <nav>
             <div className="right">
-              <img src="./images/IMAGE (7).png" alt=""></img>
+              <img src="/images/IMAGE (7).png" alt=""></img>
               <h1>Branding & Design Studio</h1>
               <h2>Double Bay 2028, New York</h2>
             </div>
