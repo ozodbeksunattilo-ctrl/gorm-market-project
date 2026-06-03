@@ -219,7 +219,7 @@ function App() {
               <input placeholder="Email*" type="email" />
               <input placeholder="Website URL**" type="url" />
               <textarea placeholder="Project Details*" name="" id=""></textarea>
-              <button className="send">SEND PROPOSAL</button>
+              <button className="send ">SEND PROPOSAL</button>
             </div>
 
             </div>
